@@ -1,0 +1,25 @@
+TalentFlow / smoke checks / 2026-11-23
+
+PASS: HTML JS syntax (Node.js --check)
+PASS: service-worker JS syntax
+PASS: role selector: 3 roles
+PASS: recruiter KPI: 4 cards, demo records: 15
+PASS: six pipeline columns and cards
+PASS: stage drag-and-drop (new -> screening)
+PASS: applicant notes are persisted in test storage
+PASS: explicit status transition and candidate notification
+PASS: feedback message saved as a candidate notification
+PASS: interview scheduler, quick slot selection
+PASS: search filtering
+PASS: JSON download event
+PASS: manager feedback and ratings
+PASS: four vacancy cards
+PASS: candidate application with consent and duplicate check
+PASS: candidate notifications after application
+PASS: reset demo data to 15 applications
+PASS: mobile: bottom navigation and no document horizontal overflow
+PASS: no page-level JavaScript errors in Chromium scenarios
+
+NOTICE: Browser navigation to local HTTP/file URLs blocked by test environment administrator.
+HTML tested using Playwright page.set_content and in-memory localStorage/sessionStorage shims.
+Actual service-worker installation and offline navigation on physical devices not verified.
